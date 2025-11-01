@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: bold;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background: url(/img/scissor.jpg);
+  background-position: center;
+  border: #0e3544 5px solid;
+  padding: 40px 60px;
+  border-radius: 30px;
+  transform: translateY(150px);
+}
+
+.info {
+  color: rgb(27, 25, 25);
+}
+
+.RPS {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  border: 3px solid rgba(0, 0, 0, 0.315);
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+}
+
+h1 {
+  font-size: 3rem;
+  color: rgb(60, 83, 109);
+  margin: 20px 0;
+}
+
+p {
+  font-size: 2rem;
+  color: rgb(51, 92, 136);
+  margin: 0 20px;
+}
+
+.choices {
+  margin: 20px 0;
+}
+
+.choices button {
+  font-size: 1.5rem;
+  min-width: 200px;
+  padding: 25px 20px;
+  margin: 0 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 200px;
+  background-color: #454766;
+  color: rgb(167, 132, 132);
+  transition: background-color 0.5s ease;
+}
+
+.choices button:hover {
+  background-color: #bbcabcd3;
+}
+
+.game {
+  display: flex;
+  justify-content: space-around; 
+  align-items: center;
+  /* justify-content: space-between; */
+  margin: 0 50px;
+}
+
+#userDisplay,
+#computerDisplay {
+  margin-top: 20px;
+  font-size: 1.5rem;
+  color: rgb(27, 28, 29);
+}
+
+#resultDisplay {
+  font-size: 4rem;
+  margin: 40px 0;
+}
+
+.display {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.scoreBoard {
+  font-size: 2rem;
+}
+
+.blueText,
+#playerScoreDisplay {
+  color: rgba(0, 0, 255, 0.315);
+}
+
+.brownText,
+#computerScoreDisplay {
+  color: rgba(165, 42, 42, 0.479);
+}
+
+/* About-Us */
+
+.wrapper {
+  color: white;
+  background: url(/img/grapes-.jpg);
+  background-position: center;
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-us {
+  font-family: s;
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(110, 63, 63, 0.356);
+  border: 5px solid rgba(46, 44, 40, 0.555);
+  border-radius: 50px;
+  margin: 30px 10px;
+}
+
+.steps {
+  font-style: italic;
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(112, 66, 28, 0.356);
+  border: 5px solid rgba(46, 44, 40, 0.555);
+  border-radius: 30px;
+  margin: 30px 10px;
+}
+span {
+  display: flex;
+}
+
+.objectives {
+  font-style: bold;
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(20, 11, 3, 0.267);
+  border: 5px solid rgba(82, 68, 42, 0.781);
+  border-radius: 10px;
+  margin: 30px 10px;
+}
+
+.about-info {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(112, 66, 28, 0.356);
+  border: 5px solid rgba(46, 44, 40, 0.555);
+  border-radius: 30px;
+  margin: 30px 10px;
+}
+
+h2 {
+    color: #454766;
+    font-size: 3rem;
+}
